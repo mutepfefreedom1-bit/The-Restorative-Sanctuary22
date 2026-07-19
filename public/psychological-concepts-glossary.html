@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Psychological Concepts Glossary</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Editorial & Tech Typography pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAF9F6;
+        }
+        .serif-heading {
+            font-family: 'Playfair Display', serif;
+        }
+        .mono-text {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        /* Custom card shadows */
+        .card-shadow {
+            box-shadow: 0 4px 20px -2px rgba(139, 92, 246, 0.03), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .card-shadow:hover {
+            box-shadow: 0 10px 30px -4px rgba(99, 102, 241, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03);
+            transform: translateY(-2px);
+        }
+        /* Expandable drawer transition */
+        .drawer-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+            opacity: 0;
+        }
+        .drawer-active {
+            max-height: 500px; /* Safe upper bound */
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased py-16 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-7xl mx-auto space-y-16">
+        
+        <!-- Header Section -->
+        <div class="text-center space-y-4 max-w-3xl mx-auto">
+            <span class="text-xs tracking-widest text-indigo-600 uppercase font-mono font-bold block animate-fade-in">Interactive Lexicon</span>
+            <h1 class="serif-heading text-4xl sm:text-5xl font-bold tracking-tight text-slate-900">Core Psychological Concepts</h1>
+            <p class="text-base font-light text-slate-500 leading-relaxed max-w-2xl mx-auto">
+                Explore the foundational frameworks governing somatic wellness, relational dynamics, and internal regulation. Click each concept to uncover their impact and reflection prompts.
+            </p>
+        </div>
+
+        <!-- Interactive Tracks and Bento Grid -->
+        <div class="space-y-16">
+            
+            <!-- Track 1 -->
+            <div class="space-y-6">
+                <!-- Track Title -->
+                <div class="border-b border-slate-200 pb-3">
+                    <h2 class="serif-heading text-xl sm:text-2xl font-bold text-slate-900">Somatic & System Sensitivity</h2>
+                    <p class="text-xs text-slate-500 font-light mt-1">Explore how sensory stimulus, nervous fatigue, and environmental distress trigger physical reactions.</p>
+                </div>
+                <!-- Grid of Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c1')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 01</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Somatic Wellness</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c1">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Nervous System Sensitivity (HSP / Empath)</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    A biological trait resulting in a highly attuned nervous system that processes sensory and emotional data much more deeply than average.
+                                </p>
+                            </div>
+
+                            <!-- Expandable information drawer -->
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c1">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        You act like an emotional sponge, instantly picking up on the unsaid tension, moods, or physical discomfort of people in a room. It often leads to quick sensory overload, sudden nervousness, or unexplained fatigue in crowds.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "When my energy suddenly plummets, am I actually tired, or am I just carrying the heavy emotional weight of someone else who was nearby?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Collapse/Expand trigger button -->
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c1">Uncover Impact</span>
+                            <span id="arrow-c1" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c2')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 02</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Somatic Wellness</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Emotional Dysregulation</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The temporary inability of the nervous system to manage, modulate, and successfully recover from intense emotional experiences.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c2">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        Instead of riding out a wave of frustration or sadness, you get completely hijacked by it. A minor inconvenience triggers a massive, overwhelming emotional storm (rage, panic, deep despair) that leaves you feeling out of control.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "What does my body feel like right before I lose control of my emotions? Where do I physically feel the heat, tension, or tightness?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c2">Uncover Impact</span>
+                            <span id="arrow-c2" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c3')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 03</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Somatic Wellness</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c3">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">The Window of Tolerance</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The zone of optimal nervous system arousal where you can effectively process thoughts, feelings, and life events without shutting down or boiling over.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c3">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        When trauma or stress narrows this window, daily life easily pushes you out of it. You either shoot up into hyper-arousal (panic, anxiety, racing thoughts) or crash down into hypo-arousal (depression, numbness, brain fog, emotional burnout).
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "Am I currently operating from a place of calm presence, or am I running on anxious adrenaline / feeling completely frozen?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c3">Uncover Impact</span>
+                            <span id="arrow-c3" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Track 2 -->
+            <div class="space-y-6">
+                <!-- Track Title -->
+                <div class="border-b border-slate-200 pb-3">
+                    <h2 class="serif-heading text-xl sm:text-2xl font-bold text-slate-900">Core Trauma & Childhood Wounds</h2>
+                    <p class="text-xs text-slate-500 font-light mt-1">Unpack formative relational injuries, chronic environmental distress, and unhealed family patterns.</p>
+                </div>
+                <!-- Grid of Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 4 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c4')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 04</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Somatic Wellness</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Trauma</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    Explains what trauma is and how it affects your mental health. Includes tips for helping yourself, what treatments are available and how to overcome barriers to getting support.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c4">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        Also has tips for supporting someone else who has gone through trauma.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "What tools help me define safety today, and how can I support both myself and loved ones navigating unhealed wounds?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c4">Uncover Impact</span>
+                            <span id="arrow-c4" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c5')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 05</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Relational Dynamics</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Childhood Trauma & Core Wounds</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The emotional injuries sustained during formative years due to chronic neglect, abuse, high conflict, or a mismatch with primary caregivers.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c5">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        This leaves behind an active blueprint that dictates your adult relationships. You might spend adulthood desperately seeking external validation, fearing abandonment, or avoiding deep intimacy entirely to protect yourself from getting hurt again.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "When I feel deeply triggered or hurt by a partner or friend today, how old does that hurt feeling actually feel inside my mind?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c5">Uncover Impact</span>
+                            <span id="arrow-c5" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5b -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c5b')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 05b</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Relational Dynamics</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c5b">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">How Childhood Trauma May Impact Adults</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    Unpacks how early adversity—such as emotional neglect, unstable caregiving, or high conflict—leaves behind deeply ingrained nervous system responses and behavioral blueprints.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c5b">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        In adulthood, these early wounds often resurface as hyper-vigilance, difficulty trusting others, chronic people-pleasing, fear of abandonment, or somatic symptoms like unexplained tension.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "What is one subconscious automated reaction I have today that can be directly traced back to a childhood survival adaptation?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c5b">Uncover Impact</span>
+                            <span id="arrow-c5b" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c6')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 06</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Relational Dynamics</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Hereditary Trauma & Family Patterns</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The cross-generational transmission of unhealed trauma, defensive behaviors, and emotional coping cycles from parents to children.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c6">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        Families pass down more than just genetics; they pass down relational rules. You might find yourself repeating the exact same destructive communication styles, addictions, or silent-treatment habits that your parents and grandparents used.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "What specific behavioral cycle or habit did I inherit from my family system that I am now ready to consciously break and heal?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c6">Uncover Impact</span>
+                            <span id="arrow-c6" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Track 3 -->
+            <div class="space-y-6">
+                <!-- Track Title -->
+                <div class="border-b border-slate-200 pb-3">
+                    <h2 class="serif-heading text-xl sm:text-2xl font-bold text-slate-900">Coping Mechanisms & Behavioral Cycles</h2>
+                    <p class="text-xs text-slate-500 font-light mt-1">Identify self-limiting shields, passive states, and the dynamics of conflict avoidance.</p>
+                </div>
+                <!-- Grid of Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 7 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c7')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 07</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Internal Regulation</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c7">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Coping Mechanisms</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The conscious or unconscious behavioral tactics, shields, and habits developed to tolerate, minimize, or escape painful emotions and stress.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c7">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        While they start as lifesavers during difficult times, old coping strategies often turn destructive later. This includes things like chronic procrastination, substance use, overworking, or hyper-independence to avoid relying on others.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "Is my current favorite way of handling stress actually solving my problem, or is it just acting as a temporary distraction to keep me numb?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c7">Uncover Impact</span>
+                            <span id="arrow-c7" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c8')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 08</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Internal Regulation</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Learned Helplessness</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    A cognitive state where a person becomes passive and convinced they have no power to change their situation after experiencing repeated, unavoidable stress.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c8">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        This feeds long-term depression and emotional burnout. Even when a door opens or a solution appears, you feel completely paralyzed, trapped by the subconscious belief that trying is entirely pointless because nothing will ever improve.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "In what area of my life have I completely given up trying, and what would it look like to take back one tiny ounce of control today?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c8">Uncover Impact</span>
+                            <span id="arrow-c8" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c9')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 09</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Relational Dynamics</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c9">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">People-Pleasing (The Fawn Response)</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The automatic habit of prioritizing the comfort, needs, and moods of others over your own to secure safety, avoid conflict, or prevent rejection.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c9">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        This isn't just kindness; it's a defensive shield. You say 'yes' when every fiber of your being wants to say 'no,' absorb other people's negative energies like a sponge, and suffer from total exhaustion because you are managing everyone's emotions but your own.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "What boundary am I absolutely terrified of setting right now simply because I am afraid of someone else's temporary discomfort or anger?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c9">Uncover Impact</span>
+                            <span id="arrow-c9" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 9b -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c9b')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 09b</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Relational Dynamics</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c9b">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Develop Healthy Boundaries</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    Clear, protective parameters we establish with others to communicate what we can accept, tolerate, or participate in to protect our nervous system.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c9b">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        Developing them stops chronic resentment and energetic burnout. It requires three steps: identifying somatic 'pinches' of fatigue, stating limits calmly without long apologies, and choosing to hold space regardless of external reactions.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "Where do I currently feel a 'pinch' of resentment or exhaustion in my weekly interactions? What boundary does my system desperately need to establish there?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c9b">Uncover Impact</span>
+                            <span id="arrow-c9b" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Track 4 -->
+            <div class="space-y-6">
+                <!-- Track Title -->
+                <div class="border-b border-slate-200 pb-3">
+                    <h2 class="serif-heading text-xl sm:text-2xl font-bold text-slate-900">Basic Cognition, Intuition & Consciousness</h2>
+                    <p class="text-xs text-slate-500 font-light mt-1">Examine cognitive biases, sub-conscious piloting, and somatic inner knowing.</p>
+                </div>
+                <!-- Grid of Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 10 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c10')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 10</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Internal Regulation</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c10">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">The Conscious vs. Subconscious Mind</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The duality of human cognition: the conscious mind handles deliberate, active thoughts, while the massive subconscious operates silently beneath the surface, driving habits and beliefs.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c10">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        Your conscious mind wants to succeed and change, but your subconscious acts like an autopilot. It runs old childhood programming, deep-seated fears, and bodily impulses that constantly pull you back into old familiar ruts without you realizing it.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "What is a goal I consciously claim I really want, but my daily automatic habits and self-sabotaging behaviors continuously block?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c10">Uncover Impact</span>
+                            <span id="arrow-c10" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 11 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c11')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 11</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Internal Regulation</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c11">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Pattern Recognition & Basic Cognition</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The brain's innate cognitive ability to scan the environment, match incoming information with past memories, and predict future outcomes.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c11">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        While vital for survival, an anxious brain twists pattern recognition into hypervigilance. It mistakes a friend's slightly short text message or a partner's quiet mood as an absolute guarantee that they are angry or about to leave you.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "When I assume the worst-case scenario is happening, am I looking at real facts, or is my brain just projecting an old memory onto today?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c11">Uncover Impact</span>
+                            <span id="arrow-c11" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 12 -->
+                    <div class="bg-white border border-slate-100 rounded-3xl p-6 relative flex flex-col justify-between card-shadow cursor-pointer transition-all duration-300 hover:border-indigo-100" onclick="toggleConcept('c12')">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-[10px] mono-text px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold">Concept 12</span>
+                                    <span class="text-[9px] font-mono px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 font-semibold uppercase">Internal Regulation</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-indigo-500/80 transition-colors duration-300" id="heart-icon-c12">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            
+                            <div class="space-y-2 text-left">
+                                <h3 class="serif-heading text-lg font-bold text-slate-900 leading-snug">Intuition vs. Fear-Based Nervousness</h3>
+                                <p class="text-xs font-light leading-relaxed text-slate-500">
+                                    The ability to tap into unconscious somatic wisdom (gut feelings) versus the protective, reactive anxiety driven by a survival-focused nervous system.
+                                </p>
+                            </div>
+
+                            <div class="drawer-content space-y-4 border-t border-slate-100 pt-4" id="drawer-c12">
+                                <div class="space-y-1 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-600 uppercase block">Real-World Impact</span>
+                                    <p class="text-xs font-light leading-relaxed text-slate-600">
+                                        True intuition is a quiet, grounded, and clear inner knowing that lands smoothly in your body. Fear-based nervousness, however, feels frantic, loud, highly repetitive, and leaves your chest tight and your mind racing with panic.
+                                    </p>
+                                </div>
+                                
+                                <div class="space-y-1 p-3.5 rounded-2xl bg-indigo-50/40 border border-indigo-100/50 text-left">
+                                    <span class="text-[10px] mono-text tracking-wider font-bold text-indigo-700 uppercase block">Self-Reflection Prompt</span>
+                                    <p class="text-xs italic font-light leading-relaxed text-slate-700">
+                                        "When making a decision, is the steering voice inside me one of calm, grounded clarity (intuition) or a loud, frantic attempt to escape discomfort (fear-based)?"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs font-semibold mono-text text-indigo-600 hover:text-indigo-800 uppercase tracking-wider flex items-center space-x-1.5 pt-4 mt-6 border-t border-slate-100 w-full">
+                            <span id="btn-text-c12">Uncover Impact</span>
+                            <span id="arrow-c12" class="inline-block transition-transform duration-300">&rarr;</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Vanilla Javascript Logic for complete interactivity -->
+    <script>
+        function toggleConcept(id) {
+            const drawer = document.getElementById('drawer-' + id);
+            const btnText = document.getElementById('btn-text-' + id);
+            const arrow = document.getElementById('arrow-' + id);
+            const heartIcon = document.getElementById('heart-icon-' + id);
+
+            if (drawer.classList.contains('drawer-active')) {
+                // Collapse drawer
+                drawer.classList.remove('drawer-active');
+                btnText.textContent = "Uncover Impact";
+                arrow.style.transform = "rotate(0deg)";
+                heartIcon.setAttribute('fill', 'none');
+                heartIcon.classList.remove('text-indigo-600');
+                heartIcon.classList.add('text-indigo-500/80');
+            } else {
+                // Expand drawer
+                drawer.classList.add('drawer-active');
+                btnText.textContent = "Collapse Details";
+                arrow.style.transform = "rotate(90deg)";
+                heartIcon.setAttribute('fill', 'currentColor');
+                heartIcon.classList.remove('text-indigo-500/80');
+                heartIcon.classList.add('text-indigo-600');
+            }
+        }
+    </script>
+</body>
+</html>

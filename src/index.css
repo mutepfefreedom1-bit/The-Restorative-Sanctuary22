@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Georgia", ui-serif, Georgia, serif;
+  
+  --color-parchment: #F4F1EA;
+  --color-slate-warm: #4A4E59;
+  --color-sage: #9DB29B;
+  --color-sage-dark: #7B8F79;
+  --color-sage-light: #E0E7E0;
+}
+
+/* Night Mode Colors and Variable Overrides */
+.night-mode {
+  --color-parchment: #4A4E59; /* Matching the beautiful slate-warm footer background */
+  --color-slate-warm: #F4F1EA; /* Warm high-contrast parchment white text */
+  --color-sage: #9DB29B; /* Elegant bright sage */
+  --color-sage-dark: #FFFAF0; /* Crisp ivory-cream for accented text/links */
+  --color-sage-light: #3A3E48; /* Darker slate-charcoal offset for cards and plates */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-parchment);
+    color: var(--color-slate-warm);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* Natural Tones styling classes */
+.serif-title {
+  font-family: var(--font-serif);
+}
+
+.accent-bg {
+  background-color: #9DB29B;
+}
+
+.night-mode .accent-bg {
+  background-color: #9DB29B;
+}
+
+.accent-text {
+  color: #9DB29B;
+}
+
+.night-mode .accent-text {
+  color: #C1D5BF;
+}
+
+.border-warm {
+  border-color: rgba(74, 78, 89, 0.1);
+}
+
+.night-mode .border-warm {
+  border-color: rgba(244, 241, 234, 0.12) !important;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+.night-mode .card-shadow {
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Night theme element-specific overrides to match light component classes */
+.night-mode .bg-white {
+  background-color: #3B3E48 !important; /* Premium inset slate tile background */
+}
+
+.night-mode .hover\:bg-\[\#FCFAF7\]:hover {
+  background-color: #444853 !important;
+}
+
+.night-mode .bg-white\/40 {
+  background-color: rgba(58, 62, 72, 0.4) !important;
+}
+
+.night-mode .bg-white\/50 {
+  background-color: rgba(58, 62, 72, 0.5) !important;
+}
+
+.night-mode .bg-white\/80 {
+  background-color: rgba(58, 62, 72, 0.8) !important;
+}
+
+.night-mode .bg-white\/90 {
+  background-color: rgba(58, 62, 72, 0.9) !important;
+}
+
+.night-mode .hover\:bg-white\/90:hover {
+  background-color: rgba(58, 62, 72, 0.9) !important;
+}
+
+.night-mode .bg-charcoal,
+.night-mode .bg-\[\#FCFAF5\],
+.night-mode .bg-\[\#fcfaf5\],
+.night-mode #essential-pillars,
+.night-mode [class*="FCFAF5" i] {
+  background-color: #353841 !important; /* Deep charcoal offset background */
+}
+
+.night-mode .bg-\[\#FAF9F6\],
+.night-mode .bg-\[\#faf9f6\],
+.night-mode #key-concepts-glossary,
+.night-mode [class*="FAF9F6" i] {
+  background-color: #2E313A !important; /* Darker slate coordinate background */
+}
+
+.night-mode .bg-parchment\/80 {
+  background-color: rgba(74, 78, 89, 0.8) !important;
+}
+
+.night-mode .text-slate-warm\/80 {
+  color: rgba(244, 241, 234, 0.8) !important;
+}
+
+.night-mode .text-slate-warm\/75 {
+  color: rgba(244, 241, 234, 0.75) !important;
+}
+
+.night-mode .text-slate-warm\/70 {
+  color: rgba(244, 241, 234, 0.7) !important;
+}
+
+.night-mode .text-slate-warm\/60 {
+  color: rgba(244, 241, 234, 0.6) !important;
+}
+
+.night-mode .text-slate-warm\/50 {
+  color: rgba(244, 241, 234, 0.5) !important;
+}
+
+.night-mode .text-slate-warm\/40 {
+  color: rgba(244, 241, 234, 0.4) !important;
+}
+
+.night-mode .text-slate-warm\/95 {
+  color: rgba(244, 241, 234, 0.95) !important;
+}
+
+.night-mode .text-slate-warm\/90 {
+  color: rgba(244, 241, 234, 0.9) !important;
+}
+
+.night-mode .text-slate-warm\/85 {
+  color: rgba(244, 241, 234, 0.85) !important;
+}
+
+/* Match general hardcoded off-black and dark slate hex colors for night mode */
+.night-mode [class*="text-[#1A1A1A]"] {
+  color: #FFFFFF !important;
+}
+
+.night-mode [class*="text-[#2A2A2A]"] {
+  color: rgba(244, 241, 234, 0.85) !important;
+}
+
+.night-mode [class*="text-[#334155]"] {
+  color: rgba(244, 241, 234, 0.9) !important;
+}
+
+/* Match hardcoded warm cream and white block containers inside modals */
+.night-mode [class*="bg-[#F6F5EE]"] {
+  background-color: #2E313A !important;
+  border-color: rgba(244, 241, 234, 0.12) !important;
+}
+
+.night-mode #pillar-preview-modal-panel .bg-white,
+.night-mode #reading-pull-quote {
+  background-color: #2E313A !important;
+  border-color: rgba(244, 241, 234, 0.12) !important;
+}
+
+.night-mode .bg-sage-light\/30 {
+  background-color: rgba(58, 62, 72, 0.3) !important;
+}
+
+.night-mode .bg-sage-light\/20 {
+  background-color: rgba(58, 62, 72, 0.2) !important;
+}
+
+.night-mode .bg-sage-light\/10 {
+  background-color: rgba(58, 62, 72, 0.1) !important;
+}
+
+.night-mode .text-gray-900, 
+.night-mode .text-slate-900 {
+  color: #FFFFFF !important;
+}
+
+.night-mode .text-gray-500, 
+.night-mode .text-slate-500 {
+  color: rgba(244, 241, 234, 0.6) !important;
+}
+
+.night-mode .text-gray-600, 
+.night-mode .text-slate-600 {
+  color: rgba(244, 241, 234, 0.75) !important;
+}
+
+.night-mode .bg-slate-warm {
+  background-color: #31343B !important; /* Slightly darker slate footer for perfect framing */
+}
+
+/* Ensure the footer's text and accent colors remain exactly as they were in light mode, preventing any dark-mode fading or overrides */
+#global-footer {
+  --color-parchment: #F4F1EA !important;
+  --color-slate-warm: #4A4E59 !important;
+  --color-sage: #9DB29B !important;
+  --color-sage-dark: #7B8F79 !important;
+  --color-sage-light: #E0E7E0 !important;
+}
+
+/* Base structural adjustments */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom transitions and scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-parchment);
+}
+::-webkit-scrollbar-thumb {
+  background: #C4C2BC;
+  border-radius: 3px;
+}
+.night-mode ::-webkit-scrollbar-thumb {
+  background: #3E4351;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sage);
+}
+
+/* Subtle typography helpers */
+h1, h2, h3, h4, .font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.text-justify-custom {
+  text-align: justify;
+  text-justify: inter-word;
+}

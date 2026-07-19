@@ -1,0 +1,6 @@
+{
+  "name": "The Restorative Sanctuary",
+  "description": "Professional author website, book portal, and calming restorative AI assistant for Freedom Mutepfe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
